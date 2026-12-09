@@ -1,5 +1,3 @@
-# Chirag Khanijau
-
 **Complex, made simple.** I explain AI and enterprise tech to the people who work in it.<br>
 Seventeen years selling and marketing IT at IBM, DXC and Hexaware. Now I build with AI and show what I made.<br>
 Watch me on [YouTube](https://www.youtube.com/@chiragkhanijau), hear enterprise CXOs on my podcast [CXO Spotlight](https://www.youtube.com/@cxospotlight), or find me on [LinkedIn](https://www.linkedin.com/in/chirag-khanijau).
